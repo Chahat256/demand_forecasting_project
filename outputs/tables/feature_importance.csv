@@ -1,0 +1,45 @@
+test_window,feature,importance
+Main test (pre-Christmas),mean of last 4 weeks,0.16633606585131325
+Main test (pre-Christmas),mean of last 8 weeks,0.13535627408958453
+Main test (pre-Christmas),lag 1,0.09464704370785015
+Main test (pre-Christmas),mean of last 13 weeks,0.0830775347160303
+Main test (pre-Christmas),lag 8,0.05624251152954899
+Main test (pre-Christmas),lag 3,0.0547384765997661
+Main test (pre-Christmas),last price vs usual price,0.050986064545950734
+Main test (pre-Christmas),lag 2,0.04817417375557586
+Main test (pre-Christmas),share of weeks with sales,0.04183990394760844
+Main test (pre-Christmas),mean of last 26 weeks,0.03371610461674471
+Main test (pre-Christmas),average demand level,0.03318436612604695
+Main test (pre-Christmas),weeks since last sale,0.03244462303238455
+Main test (pre-Christmas),variation in sale size,0.024147218033301984
+Main test (pre-Christmas),share of zero weeks (last 13),0.023632735529289167
+Main test (pre-Christmas),weeks to Christmas,0.023385508842032592
+Main test (pre-Christmas),week of year,0.018450420596677664
+Main test (pre-Christmas),lag 5,0.01782928015395464
+Main test (pre-Christmas),lag 7,0.014175263394527035
+Main test (pre-Christmas),lag 4,0.013763987764269122
+Main test (pre-Christmas),lag 13,0.011977050421689122
+Main test (pre-Christmas),lag 6,0.011699669978003905
+Main test (pre-Christmas),month,0.010195722767850333
+Earlier test (non-holiday),lag 1,0.20957699372634783
+Earlier test (non-holiday),mean of last 4 weeks,0.14105195674421941
+Earlier test (non-holiday),mean of last 8 weeks,0.11282973535817084
+Earlier test (non-holiday),average demand level,0.07084407656854437
+Earlier test (non-holiday),mean of last 13 weeks,0.06057572428744524
+Earlier test (non-holiday),share of weeks with sales,0.056712885340275396
+Earlier test (non-holiday),mean of last 26 weeks,0.04900584868559843
+Earlier test (non-holiday),last price vs usual price,0.043915418739425297
+Earlier test (non-holiday),lag 8,0.03922256378936817
+Earlier test (non-holiday),lag 3,0.029111047131229233
+Earlier test (non-holiday),share of zero weeks (last 13),0.026514897204692297
+Earlier test (non-holiday),variation in sale size,0.02481032162924407
+Earlier test (non-holiday),lag 5,0.022003405682517074
+Earlier test (non-holiday),weeks to Christmas,0.01954150240424856
+Earlier test (non-holiday),lag 4,0.019427909994354405
+Earlier test (non-holiday),week of year,0.01881684118564264
+Earlier test (non-holiday),lag 2,0.014357516885130863
+Earlier test (non-holiday),weeks since last sale,0.012951230167543926
+Earlier test (non-holiday),lag 13,0.011329539236003406
+Earlier test (non-holiday),lag 6,0.007297814144465922
+Earlier test (non-holiday),lag 7,0.00643986117101528
+Earlier test (non-holiday),month,0.0036629099245173912

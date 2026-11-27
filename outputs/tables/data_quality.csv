@@ -1,0 +1,8 @@
+measure,count
+rows after removing overlap,1044848
+missing customer ID,235287
+missing description,4275
+cancellation rows (invoice starts with C),19165
+rows with quantity <= 0,22557
+rows with price <= 0,6029
+exact duplicate rows,11812

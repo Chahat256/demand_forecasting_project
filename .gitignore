@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Project cache
+cache/
+
+# OS / local launcher
+run_mac.command
+.DS_Store

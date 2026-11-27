@@ -1,0 +1,9 @@
+test_window,class,eligible_products,sampled_products
+Main test (pre-Christmas),Smooth,104,50
+Main test (pre-Christmas),Erratic,956,50
+Main test (pre-Christmas),Intermittent,259,50
+Main test (pre-Christmas),Lumpy,1464,50
+Earlier test (non-holiday),Smooth,135,50
+Earlier test (non-holiday),Erratic,921,50
+Earlier test (non-holiday),Intermittent,321,50
+Earlier test (non-holiday),Lumpy,1535,50

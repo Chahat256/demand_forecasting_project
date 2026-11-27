@@ -1,0 +1,21 @@
+test_window,metric,class,best_on_validation,best_on_test,test_rank_of_validation_choice,extra_error_vs_test_best_pct,rank_correlation_validation_test
+Main test (pre-Christmas),RMSSE,Smooth,TSB,TSB,1,0.0,0.7500000000000002
+Main test (pre-Christmas),RMSSE,Erratic,SES,TSB,2,0.28801286415047755,0.7142857142857144
+Main test (pre-Christmas),RMSSE,Intermittent,Moving average,SES,2,0.1273341923895721,0.8928571428571429
+Main test (pre-Christmas),RMSSE,Lumpy,TSB,Naive,3,2.866274471754826,0.3214285714285715
+Main test (pre-Christmas),RMSSE,All products,TSB,TSB,1,0.0,0.8214285714285715
+Main test (pre-Christmas),MASE,Smooth,Moving average,TSB,5,5.1013709694806675,0.642857142857143
+Main test (pre-Christmas),MASE,Erratic,SES,TSB,2,0.2893050969880573,0.8571428571428573
+Main test (pre-Christmas),MASE,Intermittent,Moving average,TSB,2,4.157288502973944,0.8928571428571429
+Main test (pre-Christmas),MASE,Lumpy,Naive,Naive,1,0.0,0.6071428571428572
+Main test (pre-Christmas),MASE,All products,Moving average,TSB,4,5.880520147242385,0.7500000000000002
+Earlier test (non-holiday),RMSSE,Smooth,SES,TSB,2,1.2835768852512475,0.8928571428571429
+Earlier test (non-holiday),RMSSE,Erratic,TSB,Moving average,3,1.4575452281552659,0.8571428571428573
+Earlier test (non-holiday),RMSSE,Intermittent,TSB,TSB,1,0.0,0.9642857142857145
+Earlier test (non-holiday),RMSSE,Lumpy,SES,TSB,2,0.13344415344149763,0.7500000000000002
+Earlier test (non-holiday),RMSSE,All products,TSB,TSB,1,0.0,0.9642857142857145
+Earlier test (non-holiday),MASE,Smooth,SES,TSB,2,1.8857848828094381,0.9285714285714288
+Earlier test (non-holiday),MASE,Erratic,TSB,Moving average,3,5.969210397804914,0.7857142857142859
+Earlier test (non-holiday),MASE,Intermittent,Naive,Naive,1,0.0,0.9285714285714288
+Earlier test (non-holiday),MASE,Lumpy,Naive,TSB,4,14.35654376630644,0.7142857142857144
+Earlier test (non-holiday),MASE,All products,Naive,TSB,4,9.75577334054083,0.7500000000000002

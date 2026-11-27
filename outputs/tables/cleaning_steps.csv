@@ -1,0 +1,7 @@
+step,rows_removed,rows_left,reason
+1. Remove days repeated in both sheets,22523,1044848,Same transactions appear in both sheets
+2. Remove non-product codes,5992,1038856,"Postage, manual lines, discounts, fees, vouchers, test codes"
+3. Remove exact duplicate rows,11800,1027056,All eight columns identical (assumed double entry)
+4. Remove rows with price <= 0,5928,1021128,"Stock adjustments and free lines, not customer demand"
+5. Remove other invalid rows,0,1021128,"Non-cancellation with negative quantity, or positive cancellation"
+6. Set cancellation rows aside (used only in the 'net' version),17914,1003214,Kept separately for the returns-netted version

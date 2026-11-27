@@ -1,0 +1,81 @@
+test_window,lead_time,class,accuracy_measure,most_accurate,least_stock,same_winner,rank_correlation,extra_stock_if_chosen_by_accuracy_pct
+Main test (pre-Christmas),1,Erratic,MAE,TSB,Random forest,False,0.5,3.3782118241224346
+Main test (pre-Christmas),1,Erratic,MASE,TSB,Random forest,False,0.3571428571428572,3.3782118241224346
+Main test (pre-Christmas),1,Erratic,RMSSE,TSB,Random forest,False,0.8214285714285715,3.3782118241224346
+Main test (pre-Christmas),1,Erratic,protection_RMSSE,TSB,Random forest,False,0.6071428571428572,3.3782118241224346
+Main test (pre-Christmas),1,Erratic,abs_scaled_bias,Naive,Random forest,False,0.21428571428571433,95.95358486626124
+Main test (pre-Christmas),1,Intermittent,MAE,Moving average,Croston,False,0.1785714285714286,10.715579467397628
+Main test (pre-Christmas),1,Intermittent,MASE,TSB,Croston,False,0.4642857142857144,5.451370036152192
+Main test (pre-Christmas),1,Intermittent,RMSSE,SES,Croston,False,0.10714285714285716,11.487194526874367
+Main test (pre-Christmas),1,Intermittent,protection_RMSSE,Moving average,Croston,False,0.1785714285714286,10.715579467397628
+Main test (pre-Christmas),1,Intermittent,abs_scaled_bias,Random forest,Croston,False,-0.7500000000000002,11.07879366811182
+Main test (pre-Christmas),1,Lumpy,MAE,Naive,Random forest,False,0.21428571428571433,74.98255575300131
+Main test (pre-Christmas),1,Lumpy,MASE,Naive,Random forest,False,0.21428571428571433,74.98255575300131
+Main test (pre-Christmas),1,Lumpy,RMSSE,Naive,Random forest,False,0.25,74.98255575300131
+Main test (pre-Christmas),1,Lumpy,protection_RMSSE,TSB,Random forest,False,0.6071428571428572,1.1771648969813864
+Main test (pre-Christmas),1,Lumpy,abs_scaled_bias,Naive,Random forest,False,-0.42857142857142866,74.98255575300131
+Main test (pre-Christmas),1,Smooth,MAE,TSB,Random forest,False,0.3214285714285715,8.49332825616196
+Main test (pre-Christmas),1,Smooth,MASE,TSB,Random forest,False,0.3571428571428572,8.49332825616196
+Main test (pre-Christmas),1,Smooth,RMSSE,TSB,Random forest,False,0.9285714285714288,8.49332825616196
+Main test (pre-Christmas),1,Smooth,protection_RMSSE,TSB,Random forest,False,0.9285714285714288,8.49332825616196
+Main test (pre-Christmas),1,Smooth,abs_scaled_bias,Naive,Random forest,False,-0.14285714285714288,117.6655428978496
+Main test (pre-Christmas),2,Erratic,MAE,TSB,Random forest,False,0.5357142857142858,3.0160265216934157
+Main test (pre-Christmas),2,Erratic,MASE,TSB,Random forest,False,0.42857142857142866,3.0160265216934157
+Main test (pre-Christmas),2,Erratic,RMSSE,TSB,Random forest,False,0.8928571428571429,3.0160265216934157
+Main test (pre-Christmas),2,Erratic,protection_RMSSE,TSB,Random forest,False,0.642857142857143,3.0160265216934157
+Main test (pre-Christmas),2,Erratic,abs_scaled_bias,Naive,Random forest,False,0.14285714285714288,89.80897697930308
+Main test (pre-Christmas),2,Intermittent,MAE,Moving average,SBA,False,0.0,8.769883188828565
+Main test (pre-Christmas),2,Intermittent,MASE,TSB,SBA,False,0.3214285714285715,3.788510182996041
+Main test (pre-Christmas),2,Intermittent,RMSSE,SES,SBA,False,0.03571428571428572,8.508506891610468
+Main test (pre-Christmas),2,Intermittent,protection_RMSSE,Moving average,SBA,False,0.0,8.769883188828565
+Main test (pre-Christmas),2,Intermittent,abs_scaled_bias,Random forest,SBA,False,-0.642857142857143,6.499607483479508
+Main test (pre-Christmas),2,Lumpy,MAE,Naive,Random forest,False,0.1785714285714286,106.26247139133751
+Main test (pre-Christmas),2,Lumpy,MASE,Naive,Random forest,False,0.1785714285714286,106.26247139133751
+Main test (pre-Christmas),2,Lumpy,RMSSE,Naive,Random forest,False,0.21428571428571433,106.26247139133751
+Main test (pre-Christmas),2,Lumpy,protection_RMSSE,TSB,Random forest,False,0.6785714285714287,15.435559695178046
+Main test (pre-Christmas),2,Lumpy,abs_scaled_bias,Naive,Random forest,False,-0.28571428571428575,106.26247139133751
+Main test (pre-Christmas),2,Smooth,MAE,TSB,Random forest,False,0.3214285714285715,8.665457477236217
+Main test (pre-Christmas),2,Smooth,MASE,TSB,Random forest,False,0.3571428571428572,8.665457477236217
+Main test (pre-Christmas),2,Smooth,RMSSE,TSB,Random forest,False,0.9285714285714288,8.665457477236217
+Main test (pre-Christmas),2,Smooth,protection_RMSSE,TSB,Random forest,False,0.9285714285714288,8.665457477236217
+Main test (pre-Christmas),2,Smooth,abs_scaled_bias,Naive,Random forest,False,-0.14285714285714288,140.12704059254358
+Earlier test (non-holiday),1,Erratic,MAE,Moving average,TSB,False,-0.3214285714285715,11.842142822929702
+Earlier test (non-holiday),1,Erratic,MASE,Moving average,TSB,False,-0.14285714285714288,11.842142822929702
+Earlier test (non-holiday),1,Erratic,RMSSE,Moving average,TSB,False,0.0,11.842142822929702
+Earlier test (non-holiday),1,Erratic,protection_RMSSE,Moving average,TSB,False,0.14285714285714288,11.842142822929702
+Earlier test (non-holiday),1,Erratic,abs_scaled_bias,TSB,TSB,True,-0.1785714285714286,0.0
+Earlier test (non-holiday),1,Intermittent,MAE,TSB,Croston,False,0.42857142857142866,4.615511505410397
+Earlier test (non-holiday),1,Intermittent,MASE,Naive,Croston,False,-0.5,66.76766746565636
+Earlier test (non-holiday),1,Intermittent,RMSSE,TSB,Croston,False,0.42857142857142866,4.615511505410397
+Earlier test (non-holiday),1,Intermittent,protection_RMSSE,TSB,Croston,False,0.42857142857142866,4.615511505410397
+Earlier test (non-holiday),1,Intermittent,abs_scaled_bias,Naive,Croston,False,-0.3214285714285715,66.76766746565636
+Earlier test (non-holiday),1,Lumpy,MAE,Naive,TSB,False,0.03571428571428572,30.077188270990305
+Earlier test (non-holiday),1,Lumpy,MASE,TSB,TSB,True,0.642857142857143,0.0
+Earlier test (non-holiday),1,Lumpy,RMSSE,TSB,TSB,True,0.7857142857142859,0.0
+Earlier test (non-holiday),1,Lumpy,protection_RMSSE,TSB,TSB,True,0.6785714285714287,0.0
+Earlier test (non-holiday),1,Lumpy,abs_scaled_bias,Random forest,TSB,False,-0.03571428571428572,12.36258973973754
+Earlier test (non-holiday),1,Smooth,MAE,SBA,Random forest,False,0.21428571428571433,10.02745061138992
+Earlier test (non-holiday),1,Smooth,MASE,TSB,Random forest,False,0.42857142857142866,1.4024348221421512
+Earlier test (non-holiday),1,Smooth,RMSSE,TSB,Random forest,False,0.6071428571428572,1.4024348221421512
+Earlier test (non-holiday),1,Smooth,protection_RMSSE,TSB,Random forest,False,0.6071428571428572,1.4024348221421512
+Earlier test (non-holiday),1,Smooth,abs_scaled_bias,Naive,Random forest,False,-0.39285714285714296,83.96976834201082
+Earlier test (non-holiday),2,Erratic,MAE,Moving average,TSB,False,-0.3571428571428572,13.7471944593891
+Earlier test (non-holiday),2,Erratic,MASE,Moving average,TSB,False,-0.21428571428571433,13.7471944593891
+Earlier test (non-holiday),2,Erratic,RMSSE,Moving average,TSB,False,-0.03571428571428572,13.7471944593891
+Earlier test (non-holiday),2,Erratic,protection_RMSSE,Moving average,TSB,False,0.10714285714285716,13.7471944593891
+Earlier test (non-holiday),2,Erratic,abs_scaled_bias,TSB,TSB,True,-0.21428571428571433,0.0
+Earlier test (non-holiday),2,Intermittent,MAE,TSB,Croston,False,0.42857142857142866,3.395058365322856
+Earlier test (non-holiday),2,Intermittent,MASE,Naive,Croston,False,-0.5,114.31577834184914
+Earlier test (non-holiday),2,Intermittent,RMSSE,TSB,Croston,False,0.42857142857142866,3.395058365322856
+Earlier test (non-holiday),2,Intermittent,protection_RMSSE,TSB,Croston,False,0.42857142857142866,3.395058365322856
+Earlier test (non-holiday),2,Intermittent,abs_scaled_bias,Naive,Croston,False,-0.3214285714285715,114.31577834184914
+Earlier test (non-holiday),2,Lumpy,MAE,Naive,TSB,False,0.03571428571428572,49.67695780606791
+Earlier test (non-holiday),2,Lumpy,MASE,TSB,TSB,True,0.642857142857143,0.0
+Earlier test (non-holiday),2,Lumpy,RMSSE,TSB,TSB,True,0.7857142857142859,0.0
+Earlier test (non-holiday),2,Lumpy,protection_RMSSE,TSB,TSB,True,0.6785714285714287,0.0
+Earlier test (non-holiday),2,Lumpy,abs_scaled_bias,Random forest,TSB,False,-0.03571428571428572,6.067427189338304
+Earlier test (non-holiday),2,Smooth,MAE,SBA,TSB,False,0.7500000000000002,8.403843494115094
+Earlier test (non-holiday),2,Smooth,MASE,TSB,TSB,True,0.9642857142857145,0.0
+Earlier test (non-holiday),2,Smooth,RMSSE,TSB,TSB,True,0.9285714285714288,0.0
+Earlier test (non-holiday),2,Smooth,protection_RMSSE,TSB,TSB,True,0.9642857142857145,0.0
+Earlier test (non-holiday),2,Smooth,abs_scaled_bias,Naive,TSB,False,0.14285714285714288,86.16298087516263

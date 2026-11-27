@@ -1,0 +1,48 @@
+[     0s] STEP 1/7  Reading data
+[     0s] Reading online_retail_II.xlsx (about 1-3 minutes the first time)...
+[    39s]   sheet 'Year 2009-2010': 525,461 rows, 2009-12-01 07:45:00 to 2010-12-09 20:01:00
+[    39s]   sheet 'Year 2010-2011': 541,910 rows, 2010-12-01 08:26:00 to 2011-12-09 12:50:00
+[    40s] STEP 2/7  Cleaning
+[    40s]   overlap between sheets: 22,523 rows, identical = True
+[    40s]   1. Remove days repeated in both sheets: removed 22,523, 1,044,848 left
+[    41s]   2. Remove non-product codes: removed 5,992, 1,038,856 left
+[    41s]   3. Remove exact duplicate rows: removed 11,800, 1,027,056 left
+[    41s]   4. Remove rows with price <= 0: removed 5,928, 1,021,128 left
+[    41s]   5. Remove other invalid rows: removed 0, 1,021,128 left
+[    41s]   6. Set cancellation rows aside (used only in the 'net' version): removed 17,914, 1,003,214 left
+[    41s]   dropping unfinished last week starting 2011-12-05
+[    41s]   103 trading weeks; closed weeks left out: 2009-12-28, 2010-12-27
+[    42s] STEP 3/7  Weekly demand and demand classes (training weeks only)
+[    42s]   Main test (pre-Christmas): Smooth       eligible   104  sampled 50
+[    42s]   Main test (pre-Christmas): Erratic      eligible   956  sampled 50
+[    42s]   Main test (pre-Christmas): Intermittent eligible   259  sampled 50
+[    42s]   Main test (pre-Christmas): Lumpy        eligible  1464  sampled 50
+[    43s]   Earlier test (non-holiday): Smooth       eligible   135  sampled 50
+[    43s]   Earlier test (non-holiday): Erratic      eligible   921  sampled 50
+[    43s]   Earlier test (non-holiday): Intermittent eligible   321  sampled 50
+[    43s]   Earlier test (non-holiday): Lumpy        eligible  1535  sampled 50
+[    43s] STEP 4/7  Forecasting (Gaps 1 and 5)
+[    43s]   Main test (pre-Christmas): tuning on validation weeks, then testing
+[    66s]   Earlier test (non-holiday): tuning on validation weeks, then testing
+[    80s]   self-tests
+[    80s]   Main test (pre-Christmas)
+[    81s]   PASS  SES, Croston, TSB, naive and moving average match separate reference code
+[    83s]   PASS  no forecast, feature or demand class changes when future data is changed
+[    83s]   PASS  stock balances, demand = filled + short, orders arrive after the lead time
+[    83s]   Earlier test (non-holiday)
+[    84s]   PASS  SES, Croston, TSB, naive and moving average match separate reference code
+[    87s]   PASS  no forecast, feature or demand class changes when future data is changed
+[    87s]   PASS  stock balances, demand = filled + short, orders arrive after the lead time
+[    87s] STEP 5/7  Stock simulation (Gaps 2 and 4)
+[    87s]   Main test (pre-Christmas)
+[   100s]   Earlier test (non-holiday)
+[   114s] STEP 6/7  Cleaning versions (Gap 3)
+[   115s]   Main test (pre-Christmas): version A: cancellations removed
+[   115s]   Main test (pre-Christmas): version B: returns subtracted
+[   156s]   Main test (pre-Christmas): version C: large orders capped
+[   199s]   Earlier test (non-holiday): version A: cancellations removed
+[   199s]   Earlier test (non-holiday): version B: returns subtracted
+[   220s]   Earlier test (non-holiday): version C: large orders capped
+[   240s] STEP 7/7  Extra check on ALL eligible products (simple methods), then reports
+[   248s] DONE. Open the folder: /Users/chahat/Desktop/Literature review/demand_forecasting_project/outputs
+[   248s] Start with outputs/results_summary.md

@@ -1,0 +1,337 @@
+test_window,lead_time,class,method,version,compared_fill_rate_from,compared_fill_rate_to,weeks_of_stock_needed,change_vs_A_pct
+Main test (pre-Christmas),1,Erratic,Croston,A: cancellations removed,0.6705030867373416,0.9296392972107265,1.2072771970711447,0.0
+Main test (pre-Christmas),1,Erratic,Croston,B: returns subtracted,0.6705030867373416,0.9296392972107265,1.2077912363131407,0.04257839402939112
+Main test (pre-Christmas),1,Erratic,Croston,C: large orders capped,0.6705030867373416,0.9296392972107265,1.145020513603962,-5.156784508000111
+Main test (pre-Christmas),1,Erratic,Moving average,A: cancellations removed,0.650322847358376,0.9295922454268188,1.2021371917975467,0.0
+Main test (pre-Christmas),1,Erratic,Moving average,B: returns subtracted,0.650322847358376,0.9295922454268188,1.2011995492033243,-0.07799796900221923
+Main test (pre-Christmas),1,Erratic,Moving average,C: large orders capped,0.650322847358376,0.9295922454268188,1.1123358761529802,-7.470138704409212
+Main test (pre-Christmas),1,Erratic,Naive,A: cancellations removed,0.8029443651889605,0.9545267058329003,3.4771420068931014,0.0
+Main test (pre-Christmas),1,Erratic,Naive,B: returns subtracted,0.8029443651889605,0.9545267058329003,3.481448668307236,0.12385635690452812
+Main test (pre-Christmas),1,Erratic,Naive,C: large orders capped,0.8029443651889605,0.9545267058329003,2.0823562517019134,-40.11299372951
+Main test (pre-Christmas),1,Erratic,Random forest,A: cancellations removed,0.7918597567486246,0.938861168279129,1.64422398931902,0.0
+Main test (pre-Christmas),1,Erratic,Random forest,B: returns subtracted,0.7918597567486246,0.938861168279129,1.6869991260701966,2.6015395121982587
+Main test (pre-Christmas),1,Erratic,Random forest,C: large orders capped,0.7918597567486246,0.938861168279129,1.5995690321244491,-2.7158682445124427
+Main test (pre-Christmas),1,Erratic,SBA,A: cancellations removed,0.6534266346232634,0.9247491175976085,1.1389303031290527,0.0
+Main test (pre-Christmas),1,Erratic,SBA,B: returns subtracted,0.6534266346232634,0.9247491175976085,1.1393791402323932,0.03940865407718874
+Main test (pre-Christmas),1,Erratic,SBA,C: large orders capped,0.6534266346232634,0.9247491175976085,1.108692955126137,-2.6548901122257273
+Main test (pre-Christmas),1,Erratic,SES,A: cancellations removed,0.6683453421935216,0.9270521297365374,1.1822344729410719,0.0
+Main test (pre-Christmas),1,Erratic,SES,B: returns subtracted,0.6683453421935216,0.9270521297365374,1.1858204916495672,0.30332550695924
+Main test (pre-Christmas),1,Erratic,SES,C: large orders capped,0.6683453421935216,0.9270521297365374,1.1352286019359352,-3.976019316049806
+Main test (pre-Christmas),1,Erratic,TSB,A: cancellations removed,0.6766635128845394,0.9283229179666417,1.1943899412945207,0.0
+Main test (pre-Christmas),1,Erratic,TSB,B: returns subtracted,0.6766635128845394,0.9283229179666417,1.197952315562295,0.2982588972503697
+Main test (pre-Christmas),1,Erratic,TSB,C: large orders capped,0.6766635128845394,0.9283229179666417,1.1538856482846753,-3.3912118320374884
+Main test (pre-Christmas),1,Intermittent,Croston,A: cancellations removed,0.4986235287482271,0.8021647376899479,8.627763139193592,0.0
+Main test (pre-Christmas),1,Intermittent,Croston,B: returns subtracted,0.4986235287482271,0.8021647376899479,8.628622373298363,0.009958944061261299
+Main test (pre-Christmas),1,Intermittent,Croston,C: large orders capped,0.4986235287482271,0.8021647376899479,8.630650619228527,0.033467307671197766
+Main test (pre-Christmas),1,Intermittent,Moving average,A: cancellations removed,0.5182293763964841,0.8078369424692953,9.884012738391945,0.0
+Main test (pre-Christmas),1,Intermittent,Moving average,B: returns subtracted,0.5182293763964841,0.8078369424692953,9.881023439333019,-0.030243779910510415
+Main test (pre-Christmas),1,Intermittent,Moving average,C: large orders capped,0.5182293763964841,0.8078369424692953,9.883819643965406,-0.0019536035783196404
+Main test (pre-Christmas),1,Intermittent,Naive,A: cancellations removed,0.7002067751571086,0.9486379487692513,39.696273552716356,0.0
+Main test (pre-Christmas),1,Intermittent,Naive,B: returns subtracted,0.7002067751571086,0.9486379487692513,39.69778560827242,0.00380906170966977
+Main test (pre-Christmas),1,Intermittent,Naive,C: large orders capped,0.7002067751571086,0.9486379487692513,38.21293397405206,-3.736722482765109
+Main test (pre-Christmas),1,Intermittent,Random forest,A: cancellations removed,0.6747037508632082,0.8827220375329619,15.214967071283276,0.0
+Main test (pre-Christmas),1,Intermittent,Random forest,B: returns subtracted,0.6747037508632082,0.8827220375329619,16.33266184386827,7.34602163349094
+Main test (pre-Christmas),1,Intermittent,Random forest,C: large orders capped,0.6747037508632082,0.8827220375329619,16.03709260903891,5.403400046177653
+Main test (pre-Christmas),1,Intermittent,SBA,A: cancellations removed,0.4950524708666001,0.8007049871230544,8.600168198272309,0.0
+Main test (pre-Christmas),1,Intermittent,SBA,B: returns subtracted,0.4950524708666001,0.8007049871230544,8.59897201497378,-0.013908836094267407
+Main test (pre-Christmas),1,Intermittent,SBA,C: large orders capped,0.4950524708666001,0.8007049871230544,8.642979755165394,0.49779906515881045
+Main test (pre-Christmas),1,Intermittent,SES,A: cancellations removed,0.5126623558037424,0.8079361488185018,9.865108960286575,0.0
+Main test (pre-Christmas),1,Intermittent,SES,B: returns subtracted,0.5126623558037424,0.8079361488185018,9.854035032007127,-0.11225348168000249
+Main test (pre-Christmas),1,Intermittent,SES,C: large orders capped,0.5126623558037424,0.8079361488185018,9.879194220798231,0.1427785599567022
+Main test (pre-Christmas),1,Intermittent,TSB,A: cancellations removed,0.5052776804872944,0.7991689239798484,8.939162560407981,0.0
+Main test (pre-Christmas),1,Intermittent,TSB,B: returns subtracted,0.5052776804872944,0.7991689239798484,8.943712415034684,0.05089799627153724
+Main test (pre-Christmas),1,Intermittent,TSB,C: large orders capped,0.5052776804872944,0.7991689239798484,8.877870995402949,-0.6856522027745116
+Main test (pre-Christmas),1,Lumpy,Croston,A: cancellations removed,0.6351934211478862,0.8746845161015625,3.348174278989624,0.0
+Main test (pre-Christmas),1,Lumpy,Croston,B: returns subtracted,0.6351934211478862,0.8746845161015625,3.3320371514759186,-0.4819679672879884
+Main test (pre-Christmas),1,Lumpy,Croston,C: large orders capped,0.6351934211478862,0.8746845161015625,3.31777595691428,-0.9079074009408328
+Main test (pre-Christmas),1,Lumpy,Moving average,A: cancellations removed,0.5877947414684992,0.8783005133055489,2.995831938426273,0.0
+Main test (pre-Christmas),1,Lumpy,Moving average,B: returns subtracted,0.5877947414684992,0.8783005133055489,2.9892646905337705,-0.21921282727068725
+Main test (pre-Christmas),1,Lumpy,Moving average,C: large orders capped,0.5877947414684992,0.8783005133055489,2.900503478959271,-3.182036289962198
+Main test (pre-Christmas),1,Lumpy,Naive,A: cancellations removed,0.7682245867110169,0.9493827137984489,8.044087282794024,0.0
+Main test (pre-Christmas),1,Lumpy,Naive,B: returns subtracted,0.7682245867110169,0.9493827137984489,8.033256409573754,-0.13464390476514154
+Main test (pre-Christmas),1,Lumpy,Naive,C: large orders capped,0.7682245867110169,0.9493827137984489,6.074579083372349,-24.483923783800464
+Main test (pre-Christmas),1,Lumpy,Random forest,A: cancellations removed,0.7194575174531437,0.9124992210089595,4.131273984222561,0.0
+Main test (pre-Christmas),1,Lumpy,Random forest,B: returns subtracted,0.7194575174531437,0.9124992210089595,4.215345081253403,2.034992047293671
+Main test (pre-Christmas),1,Lumpy,Random forest,C: large orders capped,0.7194575174531437,0.9124992210089595,4.1122695690747735,-0.4600134297644276
+Main test (pre-Christmas),1,Lumpy,SBA,A: cancellations removed,0.5483138625314036,0.884254483860609,2.9572356042598065,0.0
+Main test (pre-Christmas),1,Lumpy,SBA,B: returns subtracted,0.5483138625314036,0.884254483860609,2.9723247644468733,0.5102454523857158
+Main test (pre-Christmas),1,Lumpy,SBA,C: large orders capped,0.5483138625314036,0.884254483860609,2.869706710910168,-2.9598214367348996
+Main test (pre-Christmas),1,Lumpy,SES,A: cancellations removed,0.629601637447252,0.8795643728198298,3.024701594594533,0.0
+Main test (pre-Christmas),1,Lumpy,SES,B: returns subtracted,0.629601637447252,0.8795643728198298,3.0043178687704555,-0.6739086546754036
+Main test (pre-Christmas),1,Lumpy,SES,C: large orders capped,0.629601637447252,0.8795643728198298,2.9125121308309607,-3.709108494010349
+Main test (pre-Christmas),1,Lumpy,TSB,A: cancellations removed,0.6870184310302757,0.8877431923368577,3.286462668437663,0.0
+Main test (pre-Christmas),1,Lumpy,TSB,B: returns subtracted,0.6870184310302757,0.8877431923368577,3.2482551014056007,-1.1625741986664884
+Main test (pre-Christmas),1,Lumpy,TSB,C: large orders capped,0.6870184310302757,0.8877431923368577,3.400503007887483,3.4700025819563995
+Main test (pre-Christmas),1,Smooth,Croston,A: cancellations removed,0.70823978750448,0.9363592418214594,1.0788043557135079,0.0
+Main test (pre-Christmas),1,Smooth,Croston,B: returns subtracted,0.70823978750448,0.9363592418214594,1.0778453337092235,-0.08889674936936043
+Main test (pre-Christmas),1,Smooth,Croston,C: large orders capped,0.70823978750448,0.9363592418214594,0.9870594669277666,-8.504312046929241
+Main test (pre-Christmas),1,Smooth,Moving average,A: cancellations removed,0.7107123160800547,0.935665066912844,1.1215286840793448,0.0
+Main test (pre-Christmas),1,Smooth,Moving average,B: returns subtracted,0.7107123160800547,0.935665066912844,1.1133305075543893,-0.7309823316454245
+Main test (pre-Christmas),1,Smooth,Moving average,C: large orders capped,0.7107123160800547,0.935665066912844,1.0057332896300306,-10.324782245259279
+Main test (pre-Christmas),1,Smooth,Naive,A: cancellations removed,0.7959004464515302,0.953862070340642,2.85746986515399,0.0
+Main test (pre-Christmas),1,Smooth,Naive,B: returns subtracted,0.7959004464515302,0.953862070340642,2.8692914599333297,0.4137084671828273
+Main test (pre-Christmas),1,Smooth,Naive,C: large orders capped,0.7959004464515302,0.953862070340642,1.582108499719417,-44.63253947092258
+Main test (pre-Christmas),1,Smooth,Random forest,A: cancellations removed,0.7903207102412543,0.9435302059526998,1.255079290652558,0.0
+Main test (pre-Christmas),1,Smooth,Random forest,B: returns subtracted,0.7903207102412543,0.9435302059526998,1.2455977951670694,-0.7554499190691732
+Main test (pre-Christmas),1,Smooth,Random forest,C: large orders capped,0.7903207102412543,0.9435302059526998,1.2273418131821618,-2.2100179388646057
+Main test (pre-Christmas),1,Smooth,SBA,A: cancellations removed,0.6900943421165726,0.9291033965210821,1.0065225835964655,0.0
+Main test (pre-Christmas),1,Smooth,SBA,B: returns subtracted,0.6900943421165726,0.9291033965210821,1.0058601948549695,-0.06580962536669732
+Main test (pre-Christmas),1,Smooth,SBA,C: large orders capped,0.6900943421165726,0.9291033965210821,0.9398464461389399,-6.624405507055908
+Main test (pre-Christmas),1,Smooth,SES,A: cancellations removed,0.7115059342119712,0.9367760981607336,1.09146379388328,0.0
+Main test (pre-Christmas),1,Smooth,SES,B: returns subtracted,0.7115059342119712,0.9367760981607336,1.0875314714467084,-0.3602796958184995
+Main test (pre-Christmas),1,Smooth,SES,C: large orders capped,0.7115059342119712,0.9367760981607336,0.9967315757733731,-8.679373392026369
+Main test (pre-Christmas),1,Smooth,TSB,A: cancellations removed,0.7178913451362279,0.936260857854865,1.0948797542523405,0.0
+Main test (pre-Christmas),1,Smooth,TSB,B: returns subtracted,0.7178913451362279,0.936260857854865,1.0901755197500367,-0.42965763902687026
+Main test (pre-Christmas),1,Smooth,TSB,C: large orders capped,0.7178913451362279,0.936260857854865,1.0073794356059889,-7.991774284483222
+Main test (pre-Christmas),2,Erratic,Croston,A: cancellations removed,0.6741975140625374,0.9315377339911144,1.6895244493116854,0.0
+Main test (pre-Christmas),2,Erratic,Croston,B: returns subtracted,0.6741975140625374,0.9315377339911144,1.6873821093200727,-0.12680136073115467
+Main test (pre-Christmas),2,Erratic,Croston,C: large orders capped,0.6741975140625374,0.9315377339911144,1.5863010731166587,-6.109611271803739
+Main test (pre-Christmas),2,Erratic,Moving average,A: cancellations removed,0.6568227944529826,0.9331171800952264,1.7047671946006366,0.0
+Main test (pre-Christmas),2,Erratic,Moving average,B: returns subtracted,0.6568227944529826,0.9331171800952264,1.7017076753945009,-0.1794684468252261
+Main test (pre-Christmas),2,Erratic,Moving average,C: large orders capped,0.6568227944529826,0.9331171800952264,1.5512923988590326,-9.002683546920165
+Main test (pre-Christmas),2,Erratic,Naive,A: cancellations removed,0.851831124638049,0.9632125678020236,5.362297646215809,0.0
+Main test (pre-Christmas),2,Erratic,Naive,B: returns subtracted,0.851831124638049,0.9632125678020236,5.366138444452102,0.0716259799379726
+Main test (pre-Christmas),2,Erratic,Naive,C: large orders capped,0.851831124638049,0.9632125678020236,3.5141819239417704,-34.46499698833875
+Main test (pre-Christmas),2,Erratic,Random forest,A: cancellations removed,0.8033769878797296,0.9458323420992256,2.3617980059990336,0.0
+Main test (pre-Christmas),2,Erratic,Random forest,B: returns subtracted,0.8033769878797296,0.9458323420992256,2.4315052580202297,2.951448508472687
+Main test (pre-Christmas),2,Erratic,Random forest,C: large orders capped,0.8033769878797296,0.9458323420992256,2.257861442236677,-4.4007389073220775
+Main test (pre-Christmas),2,Erratic,SBA,A: cancellations removed,0.6570370379028841,0.9225525228046556,1.5692952538655387,0.0
+Main test (pre-Christmas),2,Erratic,SBA,B: returns subtracted,0.6570370379028841,0.9225525228046556,1.5694390908723066,0.009165707116842725
+Main test (pre-Christmas),2,Erratic,SBA,C: large orders capped,0.6570370379028841,0.9225525228046556,1.5060658413964811,-4.029159733537002
+Main test (pre-Christmas),2,Erratic,SES,A: cancellations removed,0.6696751164403344,0.9275214412905319,1.6433311486233775,0.0
+Main test (pre-Christmas),2,Erratic,SES,B: returns subtracted,0.6696751164403344,0.9275214412905319,1.6442220155948566,0.054211043965501915
+Main test (pre-Christmas),2,Erratic,SES,C: large orders capped,0.6696751164403344,0.9275214412905319,1.5560623358082115,-5.310482484815749
+Main test (pre-Christmas),2,Erratic,TSB,A: cancellations removed,0.679291993692228,0.9281803764059879,1.6506810067389603,0.0
+Main test (pre-Christmas),2,Erratic,TSB,B: returns subtracted,0.679291993692228,0.9281803764059879,1.6498281315309764,-0.051668081507094676
+Main test (pre-Christmas),2,Erratic,TSB,C: large orders capped,0.679291993692228,0.9281803764059879,1.5746236298158174,-4.6076362793681
+Main test (pre-Christmas),2,Intermittent,Croston,A: cancellations removed,0.4938003740375748,0.8285666446065607,9.46258575156292,0.0
+Main test (pre-Christmas),2,Intermittent,Croston,B: returns subtracted,0.4938003740375748,0.8285666446065607,9.46089895557452,-0.017825951940475537
+Main test (pre-Christmas),2,Intermittent,Croston,C: large orders capped,0.4938003740375748,0.8285666446065607,9.498472918274144,0.3792532786854652
+Main test (pre-Christmas),2,Intermittent,Moving average,A: cancellations removed,0.518234861112784,0.8261611182934713,10.709678023678645,0.0
+Main test (pre-Christmas),2,Intermittent,Moving average,B: returns subtracted,0.518234861112784,0.8261611182934713,10.692028954867913,-0.16479551272886583
+Main test (pre-Christmas),2,Intermittent,Moving average,C: large orders capped,0.518234861112784,0.8261611182934713,10.730284656152865,0.19241131646217102
+Main test (pre-Christmas),2,Intermittent,Naive,A: cancellations removed,0.7538052708541609,0.9739697802197803,53.04010743962191,0.0
+Main test (pre-Christmas),2,Intermittent,Naive,B: returns subtracted,0.7538052708541609,0.9739697802197803,53.041009609251624,0.0017009196874973043
+Main test (pre-Christmas),2,Intermittent,Naive,C: large orders capped,0.7538052708541609,0.9739697802197803,51.211816792931856,-3.446996499340216
+Main test (pre-Christmas),2,Intermittent,Random forest,A: cancellations removed,0.7100736758214391,0.8978108230471676,17.46921081182558,0.0
+Main test (pre-Christmas),2,Intermittent,Random forest,B: returns subtracted,0.7100736758214391,0.8978108230471676,17.68653723404108,1.2440540363070296
+Main test (pre-Christmas),2,Intermittent,Random forest,C: large orders capped,0.7100736758214391,0.8978108230471676,17.407401232884922,-0.3538200987237228
+Main test (pre-Christmas),2,Intermittent,SBA,A: cancellations removed,0.4925082113391622,0.826503159792345,9.394480204312183,0.0
+Main test (pre-Christmas),2,Intermittent,SBA,B: returns subtracted,0.4925082113391622,0.826503159792345,9.387910840799684,-0.06992790840608665
+Main test (pre-Christmas),2,Intermittent,SBA,C: large orders capped,0.4925082113391622,0.826503159792345,9.460838663680981,0.7063558379561963
+Main test (pre-Christmas),2,Intermittent,SES,A: cancellations removed,0.5291901251163786,0.8269776628600157,10.959126540526386,0.0
+Main test (pre-Christmas),2,Intermittent,SES,B: returns subtracted,0.5291901251163786,0.8269776628600157,10.963486011060224,0.03977936122661063
+Main test (pre-Christmas),2,Intermittent,SES,C: large orders capped,0.5291901251163786,0.8269776628600157,11.009477226626917,0.45944068548104955
+Main test (pre-Christmas),2,Intermittent,TSB,A: cancellations removed,0.49028140088253797,0.8339325089009962,9.779752307143525,0.0
+Main test (pre-Christmas),2,Intermittent,TSB,B: returns subtracted,0.49028140088253797,0.8339325089009962,9.76816199056925,-0.11851339594570742
+Main test (pre-Christmas),2,Intermittent,TSB,C: large orders capped,0.49028140088253797,0.8339325089009962,9.514971602128139,-2.7074377417716455
+Main test (pre-Christmas),2,Lumpy,Croston,A: cancellations removed,0.6772303321925056,0.864737567528431,4.387534146213507,0.0
+Main test (pre-Christmas),2,Lumpy,Croston,B: returns subtracted,0.6772303321925056,0.864737567528431,4.3637874812364705,-0.5412303172051658
+Main test (pre-Christmas),2,Lumpy,Croston,C: large orders capped,0.6772303321925056,0.864737567528431,4.385085301224869,-0.05581369641877165
+Main test (pre-Christmas),2,Lumpy,Moving average,A: cancellations removed,0.6340931399252112,0.870692630283841,3.8452098041720313,0.0
+Main test (pre-Christmas),2,Lumpy,Moving average,B: returns subtracted,0.6340931399252112,0.870692630283841,3.8380904905007904,-0.18514760010016618
+Main test (pre-Christmas),2,Lumpy,Moving average,C: large orders capped,0.6340931399252112,0.870692630283841,3.6926194414905313,-3.9683234583439475
+Main test (pre-Christmas),2,Lumpy,Naive,A: cancellations removed,0.8170529920780153,0.9463581962778971,11.65120071103342,0.0
+Main test (pre-Christmas),2,Lumpy,Naive,B: returns subtracted,0.8170529920780153,0.9463581962778971,11.651088212669588,-0.0009655516767903549
+Main test (pre-Christmas),2,Lumpy,Naive,C: large orders capped,0.8170529920780153,0.9463581962778971,8.71685671958929,-25.184906381926574
+Main test (pre-Christmas),2,Lumpy,Random forest,A: cancellations removed,0.7725637574207385,0.9172504791479731,5.5969911576921145,0.0
+Main test (pre-Christmas),2,Lumpy,Random forest,B: returns subtracted,0.7725637574207385,0.9172504791479731,5.753182176952122,2.7906247278119967
+Main test (pre-Christmas),2,Lumpy,Random forest,C: large orders capped,0.7725637574207385,0.9172504791479731,5.458043017002053,-2.4825506557947796
+Main test (pre-Christmas),2,Lumpy,SBA,A: cancellations removed,0.6148011963068618,0.874979146137161,3.9339497690007454,0.0
+Main test (pre-Christmas),2,Lumpy,SBA,B: returns subtracted,0.6148011963068618,0.874979146137161,3.9674809143289465,0.8523531640496351
+Main test (pre-Christmas),2,Lumpy,SBA,C: large orders capped,0.6148011963068618,0.874979146137161,3.8451166279024784,-2.258115794926163
+Main test (pre-Christmas),2,Lumpy,SES,A: cancellations removed,0.6810971235113781,0.8759552489930348,4.161744163038269,0.0
+Main test (pre-Christmas),2,Lumpy,SES,B: returns subtracted,0.6810971235113781,0.8759552489930348,4.146202208162126,-0.3734481089485375
+Main test (pre-Christmas),2,Lumpy,SES,C: large orders capped,0.6810971235113781,0.8759552489930348,3.8254502194522515,-8.08060107521138
+Main test (pre-Christmas),2,Lumpy,TSB,A: cancellations removed,0.708911903120217,0.8890121386347316,4.303170232650542,0.0
+Main test (pre-Christmas),2,Lumpy,TSB,B: returns subtracted,0.708911903120217,0.8890121386347316,4.248151083301648,-1.2785724564515988
+Main test (pre-Christmas),2,Lumpy,TSB,C: large orders capped,0.708911903120217,0.8890121386347316,4.4510080287009455,3.435555370983834
+Main test (pre-Christmas),2,Smooth,Croston,A: cancellations removed,0.7179908592392497,0.9341631111642136,1.4442997541678226,0.0
+Main test (pre-Christmas),2,Smooth,Croston,B: returns subtracted,0.7179908592392497,0.9341631111642136,1.4397283924770647,-0.3165105912097732
+Main test (pre-Christmas),2,Smooth,Croston,C: large orders capped,0.7179908592392497,0.9341631111642136,1.3560371168703886,-6.111102424737947
+Main test (pre-Christmas),2,Smooth,Moving average,A: cancellations removed,0.7164384128662008,0.9354696373418994,1.51996524369511,0.0
+Main test (pre-Christmas),2,Smooth,Moving average,B: returns subtracted,0.7164384128662008,0.9354696373418994,1.5072390501332305,-0.8372687214177166
+Main test (pre-Christmas),2,Smooth,Moving average,C: large orders capped,0.7164384128662008,0.9354696373418994,1.3389623976834515,-11.9083542707616
+Main test (pre-Christmas),2,Smooth,Naive,A: cancellations removed,0.8310960083042125,0.9640786436169354,4.617774122725423,0.0
+Main test (pre-Christmas),2,Smooth,Naive,B: returns subtracted,0.8310960083042125,0.9640786436169354,4.639025513004487,0.46020852718799965
+Main test (pre-Christmas),2,Smooth,Naive,C: large orders capped,0.8310960083042125,0.9640786436169354,2.4524070969772134,-46.89200831828917
+Main test (pre-Christmas),2,Smooth,Random forest,A: cancellations removed,0.8107375999452804,0.9457105829819688,1.7477230867028895,0.0
+Main test (pre-Christmas),2,Smooth,Random forest,B: returns subtracted,0.8107375999452804,0.9457105829819688,1.7563064870105658,0.4911190092401263
+Main test (pre-Christmas),2,Smooth,Random forest,C: large orders capped,0.8107375999452804,0.9457105829819688,1.721541481099767,-1.498040839668402
+Main test (pre-Christmas),2,Smooth,SBA,A: cancellations removed,0.6965904749489517,0.9229144568179055,1.3136157525725942,0.0
+Main test (pre-Christmas),2,Smooth,SBA,B: returns subtracted,0.6965904749489517,0.9229144568179055,1.3106847254036993,-0.22312667636291694
+Main test (pre-Christmas),2,Smooth,SBA,C: large orders capped,0.6965904749489517,0.9229144568179055,1.2115795682311552,-7.767582273706042
+Main test (pre-Christmas),2,Smooth,SES,A: cancellations removed,0.7203130931905203,0.9357004954782405,1.4688240144434257,0.0
+Main test (pre-Christmas),2,Smooth,SES,B: returns subtracted,0.7203130931905203,0.9357004954782405,1.4615300829499587,-0.49658307746492936
+Main test (pre-Christmas),2,Smooth,SES,C: large orders capped,0.7203130931905203,0.9357004954782405,1.3717376159344756,-6.609804684173726
+Main test (pre-Christmas),2,Smooth,TSB,A: cancellations removed,0.7287303570410453,0.9343940224629897,1.464473591584672,0.0
+Main test (pre-Christmas),2,Smooth,TSB,B: returns subtracted,0.7287303570410453,0.9343940224629897,1.459337283152185,-0.3507272826223651
+Main test (pre-Christmas),2,Smooth,TSB,C: large orders capped,0.7287303570410453,0.9343940224629897,1.3738694563466463,-6.186805672609308
+Earlier test (non-holiday),1,Erratic,Croston,A: cancellations removed,0.7514076005993219,0.9593906463337463,2.1188879361667183,0.0
+Earlier test (non-holiday),1,Erratic,Croston,B: returns subtracted,0.7514076005993219,0.9593906463337463,2.1101189204706743,-0.41384990429971236
+Earlier test (non-holiday),1,Erratic,Croston,C: large orders capped,0.7514076005993219,0.9593906463337463,2.09461955674148,-1.145335674011272
+Earlier test (non-holiday),1,Erratic,Moving average,A: cancellations removed,0.638493215472455,0.9616870523654929,1.9086570756253538,0.0
+Earlier test (non-holiday),1,Erratic,Moving average,B: returns subtracted,0.638493215472455,0.9616870523654929,1.8968528203395503,-0.618458676341116
+Earlier test (non-holiday),1,Erratic,Moving average,C: large orders capped,0.638493215472455,0.9616870523654929,1.5982895276447264,-16.261043009988498
+Earlier test (non-holiday),1,Erratic,Naive,A: cancellations removed,0.8052050774180861,0.9763269807002822,4.34176684326437,0.0
+Earlier test (non-holiday),1,Erratic,Naive,B: returns subtracted,0.8052050774180861,0.9763269807002822,4.325475913401763,-0.3752142952558657
+Earlier test (non-holiday),1,Erratic,Naive,C: large orders capped,0.8052050774180861,0.9763269807002822,2.679962738307836,-38.27483522139347
+Earlier test (non-holiday),1,Erratic,Random forest,A: cancellations removed,0.7679678460114184,0.9601161082592541,2.3621181734747916,0.0
+Earlier test (non-holiday),1,Erratic,Random forest,B: returns subtracted,0.7679678460114184,0.9601161082592541,2.2972017261537787,-2.7482302981276185
+Earlier test (non-holiday),1,Erratic,Random forest,C: large orders capped,0.7679678460114184,0.9601161082592541,2.1266221700849175,-9.969696098796277
+Earlier test (non-holiday),1,Erratic,SBA,A: cancellations removed,0.7452115959095356,0.9556206687594688,2.0412886084457904,0.0
+Earlier test (non-holiday),1,Erratic,SBA,B: returns subtracted,0.7452115959095356,0.9556206687594688,2.031793185789554,-0.465168061828658
+Earlier test (non-holiday),1,Erratic,SBA,C: large orders capped,0.7452115959095356,0.9556206687594688,2.030920064218855,-0.5079411203313233
+Earlier test (non-holiday),1,Erratic,SES,A: cancellations removed,0.7448397703270551,0.9608919861995523,2.1182652223966087,0.0
+Earlier test (non-holiday),1,Erratic,SES,B: returns subtracted,0.7448397703270551,0.9608919861995523,2.1126119171522033,-0.2668837303578697
+Earlier test (non-holiday),1,Erratic,SES,C: large orders capped,0.7448397703270551,0.9608919861995523,2.0047240061870504,-5.360103872219446
+Earlier test (non-holiday),1,Erratic,TSB,A: cancellations removed,0.7502747280965296,0.9633858297570999,2.1278813704219997,0.0
+Earlier test (non-holiday),1,Erratic,TSB,B: returns subtracted,0.7502747280965296,0.9633858297570999,2.1546793214820124,1.2593724176784393
+Earlier test (non-holiday),1,Erratic,TSB,C: large orders capped,0.7502747280965296,0.9633858297570999,2.036970145290483,-4.272382210549985
+Earlier test (non-holiday),1,Intermittent,Croston,A: cancellations removed,0.7456085275177721,0.9519071196443458,6.139563447395974,0.0
+Earlier test (non-holiday),1,Intermittent,Croston,B: returns subtracted,0.7456085275177721,0.9519071196443458,6.1439850766409965,0.07201862612720156
+Earlier test (non-holiday),1,Intermittent,Croston,C: large orders capped,0.7456085275177721,0.9519071196443458,6.205856701173611,1.0797714584374063
+Earlier test (non-holiday),1,Intermittent,Moving average,A: cancellations removed,0.7190154831444968,0.9466516889436597,6.127335614974814,0.0
+Earlier test (non-holiday),1,Intermittent,Moving average,B: returns subtracted,0.7190154831444968,0.9466516889436597,6.109304568097987,-0.2942722254801855
+Earlier test (non-holiday),1,Intermittent,Moving average,C: large orders capped,0.7190154831444968,0.9466516889436597,6.159447946410417,0.5240831162752535
+Earlier test (non-holiday),1,Intermittent,Naive,A: cancellations removed,0.8196305675554895,0.9987665723223595,14.165090459205999,0.0
+Earlier test (non-holiday),1,Intermittent,Naive,B: returns subtracted,0.8196305675554895,0.9987665723223595,14.158183770180393,-0.04875852396069025
+Earlier test (non-holiday),1,Intermittent,Naive,C: large orders capped,0.8196305675554895,0.9987665723223595,13.53876565593773,-4.421608214024609
+Earlier test (non-holiday),1,Intermittent,Random forest,A: cancellations removed,0.8349413584908892,0.9628982811881664,10.625309734572621,0.0
+Earlier test (non-holiday),1,Intermittent,Random forest,B: returns subtracted,0.8349413584908892,0.9628982811881664,10.548549993019597,-0.7224235666586143
+Earlier test (non-holiday),1,Intermittent,Random forest,C: large orders capped,0.8349413584908892,0.9628982811881664,10.202037767310205,-3.9836200340134464
+Earlier test (non-holiday),1,Intermittent,SBA,A: cancellations removed,0.7249844078390337,0.9514882052254315,5.935039874433717,0.0
+Earlier test (non-holiday),1,Intermittent,SBA,B: returns subtracted,0.7249844078390337,0.9514882052254315,5.933593664492997,-0.02436731633346234
+Earlier test (non-holiday),1,Intermittent,SBA,C: large orders capped,0.7249844078390337,0.9514882052254315,5.977183014494913,0.71007341067304
+Earlier test (non-holiday),1,Intermittent,SES,A: cancellations removed,0.7307549789632419,0.9501346821409387,6.239923536915336,0.0
+Earlier test (non-holiday),1,Intermittent,SES,B: returns subtracted,0.7307549789632419,0.9501346821409387,6.2297293487282195,-0.16337040232637934
+Earlier test (non-holiday),1,Intermittent,SES,C: large orders capped,0.7307549789632419,0.9501346821409387,6.285069511582339,0.7235020493427502
+Earlier test (non-holiday),1,Intermittent,TSB,A: cancellations removed,0.7474395542012673,0.9523060607565299,6.3772038976165915,0.0
+Earlier test (non-holiday),1,Intermittent,TSB,B: returns subtracted,0.7474395542012673,0.9523060607565299,6.354292782621813,-0.3592658375458524
+Earlier test (non-holiday),1,Intermittent,TSB,C: large orders capped,0.7474395542012673,0.9523060607565299,6.432318336688576,0.8642414443198687
+Earlier test (non-holiday),1,Lumpy,Croston,A: cancellations removed,0.7108772041133053,0.9021779800196589,5.7016565700135065,0.0
+Earlier test (non-holiday),1,Lumpy,Croston,B: returns subtracted,0.7108772041133053,0.9021779800196589,5.387426686795697,-5.511203268019083
+Earlier test (non-holiday),1,Lumpy,Croston,C: large orders capped,0.7108772041133053,0.9021779800196589,5.245109297505476,-8.007274147466747
+Earlier test (non-holiday),1,Lumpy,Moving average,A: cancellations removed,0.7021482941941422,0.9014817049118119,5.857429875490833,0.0
+Earlier test (non-holiday),1,Lumpy,Moving average,B: returns subtracted,0.7021482941941422,0.9014817049118119,5.854321679154272,-0.05306416641139844
+Earlier test (non-holiday),1,Lumpy,Moving average,C: large orders capped,0.7021482941941422,0.9014817049118119,5.151571911464415,-12.05064301290112
+Earlier test (non-holiday),1,Lumpy,Naive,A: cancellations removed,0.8322122692602402,0.9231236729859504,9.865635537195228,0.0
+Earlier test (non-holiday),1,Lumpy,Naive,B: returns subtracted,0.8322122692602402,0.9231236729859504,9.822165901517891,-0.44061667911254876
+Earlier test (non-holiday),1,Lumpy,Naive,C: large orders capped,0.8322122692602402,0.9231236729859504,8.05613782154703,-18.34142067002238
+Earlier test (non-holiday),1,Lumpy,Random forest,A: cancellations removed,0.7709246651359744,0.9126312673511118,6.798977994372574,0.0
+Earlier test (non-holiday),1,Lumpy,Random forest,B: returns subtracted,0.7709246651359744,0.9126312673511118,6.482316008239898,-4.657493911508082
+Earlier test (non-holiday),1,Lumpy,Random forest,C: large orders capped,0.7709246651359744,0.9126312673511118,6.569981039219427,-3.368108491345101
+Earlier test (non-holiday),1,Lumpy,SBA,A: cancellations removed,0.7089133362097172,0.9025274853354834,5.6520095559266466,0.0
+Earlier test (non-holiday),1,Lumpy,SBA,B: returns subtracted,0.7089133362097172,0.9025274853354834,5.3593373240920315,-5.178197753181813
+Earlier test (non-holiday),1,Lumpy,SBA,C: large orders capped,0.7089133362097172,0.9025274853354834,5.442323170796286,-3.7099439244663968
+Earlier test (non-holiday),1,Lumpy,SES,A: cancellations removed,0.7307813600772818,0.9035596419720106,6.114507187803975,0.0
+Earlier test (non-holiday),1,Lumpy,SES,B: returns subtracted,0.7307813600772818,0.9035596419720106,6.100280771300571,-0.23266660854991406
+Earlier test (non-holiday),1,Lumpy,SES,C: large orders capped,0.7307813600772818,0.9035596419720106,5.5286565910398275,-9.581321581119207
+Earlier test (non-holiday),1,Lumpy,TSB,A: cancellations removed,0.78032900356068,0.9086410971764375,5.7763891063057065,0.0
+Earlier test (non-holiday),1,Lumpy,TSB,B: returns subtracted,0.78032900356068,0.9086410971764375,5.718451953442225,-1.002999482847089
+Earlier test (non-holiday),1,Lumpy,TSB,C: large orders capped,0.78032900356068,0.9086410971764375,6.187845971178211,7.123080826105421
+Earlier test (non-holiday),1,Smooth,Croston,A: cancellations removed,0.7530974531604281,0.9626108637242362,1.1569544524832185,0.0
+Earlier test (non-holiday),1,Smooth,Croston,B: returns subtracted,0.7530974531604281,0.9626108637242362,1.0716648744329065,-7.371904560914344
+Earlier test (non-holiday),1,Smooth,Croston,C: large orders capped,0.7530974531604281,0.9626108637242362,1.0616430814342517,-8.238126474589913
+Earlier test (non-holiday),1,Smooth,Moving average,A: cancellations removed,0.7464743465199621,0.9641823762429786,1.0804159685788697,0.0
+Earlier test (non-holiday),1,Smooth,Moving average,B: returns subtracted,0.7464743465199621,0.9641823762429786,1.0399243271832408,-3.7477825738627124
+Earlier test (non-holiday),1,Smooth,Moving average,C: large orders capped,0.7464743465199621,0.9641823762429786,0.9819151636329574,-9.116933459940968
+Earlier test (non-holiday),1,Smooth,Naive,A: cancellations removed,0.8093561403794969,0.9755365357900746,2.309233791904281,0.0
+Earlier test (non-holiday),1,Smooth,Naive,B: returns subtracted,0.8093561403794969,0.9755365357900746,2.0508595530986566,-11.188743197481077
+Earlier test (non-holiday),1,Smooth,Naive,C: large orders capped,0.8093561403794969,0.9755365357900746,1.5174928951280648,-34.285870038447555
+Earlier test (non-holiday),1,Smooth,Random forest,A: cancellations removed,0.8170711912752137,0.9678983670273587,1.230936264227482,0.0
+Earlier test (non-holiday),1,Smooth,Random forest,B: returns subtracted,0.8170711912752137,0.9678983670273587,1.187897190916974,-3.496450186843647
+Earlier test (non-holiday),1,Smooth,Random forest,C: large orders capped,0.8170711912752137,0.9678983670273587,1.2068782185503077,-1.9544509635738616
+Earlier test (non-holiday),1,Smooth,SBA,A: cancellations removed,0.7209870826267971,0.9618215083503101,1.061698621202206,0.0
+Earlier test (non-holiday),1,Smooth,SBA,B: returns subtracted,0.7209870826267971,0.9618215083503101,0.9928443915941306,-6.485289538203299
+Earlier test (non-holiday),1,Smooth,SBA,C: large orders capped,0.7209870826267971,0.9618215083503101,0.9564793869781146,-9.91046160585074
+Earlier test (non-holiday),1,Smooth,SES,A: cancellations removed,0.7519536783302315,0.9631354512515453,1.1123103433036226,0.0
+Earlier test (non-holiday),1,Smooth,SES,B: returns subtracted,0.7519536783302315,0.9631354512515453,1.0345507383116925,-6.9908191953856775
+Earlier test (non-holiday),1,Smooth,SES,C: large orders capped,0.7519536783302315,0.9631354512515453,1.0079329164213202,-9.383840356307005
+Earlier test (non-holiday),1,Smooth,TSB,A: cancellations removed,0.7629122638350543,0.9638886814569136,1.0609892653023365,0.0
+Earlier test (non-holiday),1,Smooth,TSB,B: returns subtracted,0.7629122638350543,0.9638886814569136,1.0262344760881983,-3.27569659286181
+Earlier test (non-holiday),1,Smooth,TSB,C: large orders capped,0.7629122638350543,0.9638886814569136,1.0019489530463286,-5.564647465041405
+Earlier test (non-holiday),2,Erratic,Croston,A: cancellations removed,0.7844072465975053,0.9720547404194029,2.8430074647202113,0.0
+Earlier test (non-holiday),2,Erratic,Croston,B: returns subtracted,0.7844072465975053,0.9720547404194029,2.8233741813835755,-0.6905814909131003
+Earlier test (non-holiday),2,Erratic,Croston,C: large orders capped,0.7844072465975053,0.9720547404194029,2.8826756077598605,1.395288036767539
+Earlier test (non-holiday),2,Erratic,Moving average,A: cancellations removed,0.6774394001652403,0.9766372511550334,2.750189792649179,0.0
+Earlier test (non-holiday),2,Erratic,Moving average,B: returns subtracted,0.6774394001652403,0.9766372511550334,2.731243700127302,-0.6889012741054024
+Earlier test (non-holiday),2,Erratic,Moving average,C: large orders capped,0.6774394001652403,0.9766372511550334,2.263636441300007,-17.691628143252213
+Earlier test (non-holiday),2,Erratic,Naive,A: cancellations removed,0.865643333119481,0.9884140476931345,6.602517150951369,0.0
+Earlier test (non-holiday),2,Erratic,Naive,B: returns subtracted,0.865643333119481,0.9884140476931345,6.583987613799947,-0.280643529244784
+Earlier test (non-holiday),2,Erratic,Naive,C: large orders capped,0.865643333119481,0.9884140476931345,4.141065366921806,-37.280505718563525
+Earlier test (non-holiday),2,Erratic,Random forest,A: cancellations removed,0.8209624256405484,0.9745564255025181,3.506712894042744,0.0
+Earlier test (non-holiday),2,Erratic,Random forest,B: returns subtracted,0.8209624256405484,0.9745564255025181,3.273013459364731,-6.664344693716595
+Earlier test (non-holiday),2,Erratic,Random forest,C: large orders capped,0.8209624256405484,0.9745564255025181,3.200348406543756,-8.736514700688636
+Earlier test (non-holiday),2,Erratic,SBA,A: cancellations removed,0.779160934802245,0.9690436088089845,2.7614566172400754,0.0
+Earlier test (non-holiday),2,Erratic,SBA,B: returns subtracted,0.779160934802245,0.9690436088089845,2.741014006731033,-0.7402836018287284
+Earlier test (non-holiday),2,Erratic,SBA,C: large orders capped,0.779160934802245,0.9690436088089845,2.800328347828148,1.407653132965847
+Earlier test (non-holiday),2,Erratic,SES,A: cancellations removed,0.7768789873925416,0.9733399356980079,2.8322217361398296,0.0
+Earlier test (non-holiday),2,Erratic,SES,B: returns subtracted,0.7768789873925416,0.9733399356980079,2.8164722295868545,-0.5560831043702419
+Earlier test (non-holiday),2,Erratic,SES,C: large orders capped,0.7768789873925416,0.9733399356980079,2.780916852265566,-1.811471299001799
+Earlier test (non-holiday),2,Erratic,TSB,A: cancellations removed,0.785472026665357,0.9760472327666728,2.875085119375903,0.0
+Earlier test (non-holiday),2,Erratic,TSB,B: returns subtracted,0.785472026665357,0.9760472327666728,2.911039243625668,1.250541210326661
+Earlier test (non-holiday),2,Erratic,TSB,C: large orders capped,0.785472026665357,0.9760472327666728,2.759005097971604,-4.037446426264291
+Earlier test (non-holiday),2,Intermittent,Croston,A: cancellations removed,0.7637570211042578,0.9450266556523074,7.1086719483621135,0.0
+Earlier test (non-holiday),2,Intermittent,Croston,B: returns subtracted,0.7637570211042578,0.9450266556523074,7.138711967549684,0.4225827187663622
+Earlier test (non-holiday),2,Intermittent,Croston,C: large orders capped,0.7637570211042578,0.9450266556523074,7.198065599514554,1.2575295611022996
+Earlier test (non-holiday),2,Intermittent,Moving average,A: cancellations removed,0.7468686174212765,0.9436607667619139,7.50453682714031,0.0
+Earlier test (non-holiday),2,Intermittent,Moving average,B: returns subtracted,0.7468686174212765,0.9436607667619139,7.497550492995158,-0.09309480792852876
+Earlier test (non-holiday),2,Intermittent,Moving average,C: large orders capped,0.7468686174212765,0.9436607667619139,7.550168782549693,0.6080582514347066
+Earlier test (non-holiday),2,Intermittent,Naive,A: cancellations removed,0.8199744954385206,0.9922709893512814,20.924129873032875,0.0
+Earlier test (non-holiday),2,Intermittent,Naive,B: returns subtracted,0.8199744954385206,0.9922709893512814,20.91778644089312,-0.03031634853275511
+Earlier test (non-holiday),2,Intermittent,Naive,C: large orders capped,0.8199744954385206,0.9922709893512814,19.966438876758357,-4.5769692794193295
+Earlier test (non-holiday),2,Intermittent,Random forest,A: cancellations removed,0.8526198042485843,0.9559234231184177,13.847579712619739,0.0
+Earlier test (non-holiday),2,Intermittent,Random forest,B: returns subtracted,0.8526198042485843,0.9559234231184177,13.716057514541758,-0.9497847335597664
+Earlier test (non-holiday),2,Intermittent,Random forest,C: large orders capped,0.8526198042485843,0.9559234231184177,13.460631022060548,-2.7943416726213366
+Earlier test (non-holiday),2,Intermittent,SBA,A: cancellations removed,0.7556020649493016,0.9439246148359808,7.005224289696845,0.0
+Earlier test (non-holiday),2,Intermittent,SBA,B: returns subtracted,0.7556020649493016,0.9439246148359808,7.088237428592111,1.185017573489544
+Earlier test (non-holiday),2,Intermittent,SBA,C: large orders capped,0.7556020649493016,0.9439246148359808,7.114478184410591,1.5596059482982483
+Earlier test (non-holiday),2,Intermittent,SES,A: cancellations removed,0.7460283093108954,0.9462953674757638,7.418593511584654,0.0
+Earlier test (non-holiday),2,Intermittent,SES,B: returns subtracted,0.7460283093108954,0.9462953674757638,7.461828680775062,0.582794691782107
+Earlier test (non-holiday),2,Intermittent,SES,C: large orders capped,0.7460283093108954,0.9462953674757638,7.511272893410519,1.249285079188378
+Earlier test (non-holiday),2,Intermittent,TSB,A: cancellations removed,0.755404820877188,0.9475200447796902,7.479188717545104,0.0
+Earlier test (non-holiday),2,Intermittent,TSB,B: returns subtracted,0.755404820877188,0.9475200447796902,7.449764850314991,-0.39340987828117013
+Earlier test (non-holiday),2,Intermittent,TSB,C: large orders capped,0.755404820877188,0.9475200447796902,7.591986538479553,1.5081558333972955
+Earlier test (non-holiday),2,Lumpy,Croston,A: cancellations removed,0.7500155136124781,0.9017220883235469,7.416698308579738,0.0
+Earlier test (non-holiday),2,Lumpy,Croston,B: returns subtracted,0.7500155136124781,0.9017220883235469,6.898312503228475,-6.989441713593603
+Earlier test (non-holiday),2,Lumpy,Croston,C: large orders capped,0.7500155136124781,0.9017220883235469,6.6835409465096705,-9.885225629603145
+Earlier test (non-holiday),2,Lumpy,Moving average,A: cancellations removed,0.7655093684659662,0.9003762651453009,7.916432399794345,0.0
+Earlier test (non-holiday),2,Lumpy,Moving average,B: returns subtracted,0.7655093684659662,0.9003762651453009,7.9103361179781295,-0.07700794383558307
+Earlier test (non-holiday),2,Lumpy,Moving average,C: large orders capped,0.7655093684659662,0.9003762651453009,7.409015753150168,-6.409663103513119
+Earlier test (non-holiday),2,Lumpy,Naive,A: cancellations removed,0.8576628888649646,0.9316197629289313,15.690177648311,0.0
+Earlier test (non-holiday),2,Lumpy,Naive,B: returns subtracted,0.8576628888649646,0.9316197629289313,15.613389471984007,-0.4894028483817592
+Earlier test (non-holiday),2,Lumpy,Naive,C: large orders capped,0.8576628888649646,0.9316197629289313,12.610853060184436,-19.62581085535411
+Earlier test (non-holiday),2,Lumpy,Random forest,A: cancellations removed,0.814684269184261,0.9074175984410744,8.534138106918043,0.0
+Earlier test (non-holiday),2,Lumpy,Random forest,B: returns subtracted,0.814684269184261,0.9074175984410744,8.26286065264658,-3.1787328828385863
+Earlier test (non-holiday),2,Lumpy,Random forest,C: large orders capped,0.814684269184261,0.9074175984410744,8.921770838813524,4.542142710126207
+Earlier test (non-holiday),2,Lumpy,SBA,A: cancellations removed,0.7477868192127277,0.9028323646483815,7.357937548991327,0.0
+Earlier test (non-holiday),2,Lumpy,SBA,B: returns subtracted,0.7477868192127277,0.9028323646483815,6.893359870588209,-6.31396604428649
+Earlier test (non-holiday),2,Lumpy,SBA,C: large orders capped,0.7477868192127277,0.9028323646483815,7.008290991481987,-4.751964190797898
+Earlier test (non-holiday),2,Lumpy,SES,A: cancellations removed,0.7873057163424332,0.8991012474020638,7.869082936582454,0.0
+Earlier test (non-holiday),2,Lumpy,SES,B: returns subtracted,0.7873057163424332,0.8991012474020638,7.847889363112212,-0.26932710763176715
+Earlier test (non-holiday),2,Lumpy,SES,C: large orders capped,0.7873057163424332,0.8991012474020638,7.480953493485201,-4.932333872005401
+Earlier test (non-holiday),2,Lumpy,TSB,A: cancellations removed,0.8145799442523687,0.9080072574647807,7.6546890647111585,0.0
+Earlier test (non-holiday),2,Lumpy,TSB,B: returns subtracted,0.8145799442523687,0.9080072574647807,7.5677392897436615,-1.135902114801024
+Earlier test (non-holiday),2,Lumpy,TSB,C: large orders capped,0.8145799442523687,0.9080072574647807,8.381923103373461,9.500503972328822
+Earlier test (non-holiday),2,Smooth,Croston,A: cancellations removed,0.7756703606165817,0.9680427512966678,1.5720888432308104,0.0
+Earlier test (non-holiday),2,Smooth,Croston,B: returns subtracted,0.7756703606165817,0.9680427512966678,1.4449223268403995,-8.08901589359735
+Earlier test (non-holiday),2,Smooth,Croston,C: large orders capped,0.7756703606165817,0.9680427512966678,1.433047788107503,-8.844350987032213
+Earlier test (non-holiday),2,Smooth,Moving average,A: cancellations removed,0.7650385086998563,0.9684867499931317,1.4004701877038175,0.0
+Earlier test (non-holiday),2,Smooth,Moving average,B: returns subtracted,0.7650385086998563,0.9684867499931317,1.3452691226514684,-3.9416094349609576
+Earlier test (non-holiday),2,Smooth,Moving average,C: large orders capped,0.7650385086998563,0.9684867499931317,1.2882776758803165,-8.011060343058752
+Earlier test (non-holiday),2,Smooth,Naive,A: cancellations removed,0.8711288712580035,0.9865456895557629,3.586297240514898,0.0
+Earlier test (non-holiday),2,Smooth,Naive,B: returns subtracted,0.8711288712580035,0.9865456895557629,3.3279552575259563,-7.203585360142939
+Earlier test (non-holiday),2,Smooth,Naive,C: large orders capped,0.8711288712580035,0.9865456895557629,2.50823643148706,-30.060553733495244
+Earlier test (non-holiday),2,Smooth,Random forest,A: cancellations removed,0.8561567956462792,0.9768748204352412,1.9679736438180857,0.0
+Earlier test (non-holiday),2,Smooth,Random forest,B: returns subtracted,0.8561567956462792,0.9768748204352412,1.834870575387004,-6.763457877049972
+Earlier test (non-holiday),2,Smooth,Random forest,C: large orders capped,0.8561567956462792,0.9768748204352412,1.8705569251958014,-4.950102808962686
+Earlier test (non-holiday),2,Smooth,SBA,A: cancellations removed,0.7433423019437629,0.964711134257571,1.425843012325224,0.0
+Earlier test (non-holiday),2,Smooth,SBA,B: returns subtracted,0.7433423019437629,0.964711134257571,1.318631072291654,-7.519196651160886
+Earlier test (non-holiday),2,Smooth,SBA,C: large orders capped,0.7433423019437629,0.964711134257571,1.2628431498871366,-11.431823912526795
+Earlier test (non-holiday),2,Smooth,SES,A: cancellations removed,0.774116832532493,0.968254879828496,1.4930507243922826,0.0
+Earlier test (non-holiday),2,Smooth,SES,B: returns subtracted,0.774116832532493,0.968254879828496,1.3792823446557902,-7.619860322079786
+Earlier test (non-holiday),2,Smooth,SES,C: large orders capped,0.774116832532493,0.968254879828496,1.3350647394669846,-10.581421136217806
+Earlier test (non-holiday),2,Smooth,TSB,A: cancellations removed,0.7866672794300379,0.9682534592014252,1.4114058554403737,0.0
+Earlier test (non-holiday),2,Smooth,TSB,B: returns subtracted,0.7866672794300379,0.9682534592014252,1.359102599927871,-3.705755882398798
+Earlier test (non-holiday),2,Smooth,TSB,C: large orders capped,0.7866672794300379,0.9682534592014252,1.3302584480802442,-5.749402770814682

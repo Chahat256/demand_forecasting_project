@@ -1,0 +1,59 @@
+test_window,method,class,settings
+Main test (pre-Christmas),Zero,Smooth,none
+Main test (pre-Christmas),Zero,Erratic,none
+Main test (pre-Christmas),Zero,Intermittent,none
+Main test (pre-Christmas),Zero,Lumpy,none
+Main test (pre-Christmas),Naive,Smooth,none
+Main test (pre-Christmas),Naive,Erratic,none
+Main test (pre-Christmas),Naive,Intermittent,none
+Main test (pre-Christmas),Naive,Lumpy,none
+Main test (pre-Christmas),Moving average,Smooth,{'window': 13}
+Main test (pre-Christmas),Moving average,Erratic,{'window': 26}
+Main test (pre-Christmas),Moving average,Intermittent,{'window': 26}
+Main test (pre-Christmas),Moving average,Lumpy,{'window': 26}
+Main test (pre-Christmas),SES,Smooth,{'alpha': 0.1}
+Main test (pre-Christmas),SES,Erratic,{'alpha': 0.1}
+Main test (pre-Christmas),SES,Intermittent,{'alpha': 0.05}
+Main test (pre-Christmas),SES,Lumpy,{'alpha': 0.05}
+Main test (pre-Christmas),Croston,Smooth,{'alpha': 0.1}
+Main test (pre-Christmas),Croston,Erratic,{'alpha': 0.1}
+Main test (pre-Christmas),Croston,Intermittent,{'alpha': 0.1}
+Main test (pre-Christmas),Croston,Lumpy,{'alpha': 0.1}
+Main test (pre-Christmas),SBA,Smooth,{'alpha': 0.1}
+Main test (pre-Christmas),SBA,Erratic,{'alpha': 0.1}
+Main test (pre-Christmas),SBA,Intermittent,{'alpha': 0.1}
+Main test (pre-Christmas),SBA,Lumpy,{'alpha': 0.3}
+Main test (pre-Christmas),TSB,Smooth,"{'alpha': 0.1, 'beta': 0.3}"
+Main test (pre-Christmas),TSB,Erratic,"{'alpha': 0.1, 'beta': 0.15}"
+Main test (pre-Christmas),TSB,Intermittent,"{'alpha': 0.1, 'beta': 0.05}"
+Main test (pre-Christmas),TSB,Lumpy,"{'alpha': 0.05, 'beta': 0.15}"
+Main test (pre-Christmas),Random forest,all (one pooled model),"{'min_samples_leaf': 50, 'max_features': 'sqrt'}"
+Earlier test (non-holiday),Zero,Smooth,none
+Earlier test (non-holiday),Zero,Erratic,none
+Earlier test (non-holiday),Zero,Intermittent,none
+Earlier test (non-holiday),Zero,Lumpy,none
+Earlier test (non-holiday),Naive,Smooth,none
+Earlier test (non-holiday),Naive,Erratic,none
+Earlier test (non-holiday),Naive,Intermittent,none
+Earlier test (non-holiday),Naive,Lumpy,none
+Earlier test (non-holiday),Moving average,Smooth,{'window': 8}
+Earlier test (non-holiday),Moving average,Erratic,{'window': 13}
+Earlier test (non-holiday),Moving average,Intermittent,{'window': 26}
+Earlier test (non-holiday),Moving average,Lumpy,{'window': 26}
+Earlier test (non-holiday),SES,Smooth,{'alpha': 0.2}
+Earlier test (non-holiday),SES,Erratic,{'alpha': 0.05}
+Earlier test (non-holiday),SES,Intermittent,{'alpha': 0.05}
+Earlier test (non-holiday),SES,Lumpy,{'alpha': 0.2}
+Earlier test (non-holiday),Croston,Smooth,{'alpha': 0.2}
+Earlier test (non-holiday),Croston,Erratic,{'alpha': 0.05}
+Earlier test (non-holiday),Croston,Intermittent,{'alpha': 0.1}
+Earlier test (non-holiday),Croston,Lumpy,{'alpha': 0.1}
+Earlier test (non-holiday),SBA,Smooth,{'alpha': 0.2}
+Earlier test (non-holiday),SBA,Erratic,{'alpha': 0.05}
+Earlier test (non-holiday),SBA,Intermittent,{'alpha': 0.1}
+Earlier test (non-holiday),SBA,Lumpy,{'alpha': 0.1}
+Earlier test (non-holiday),TSB,Smooth,"{'alpha': 0.15, 'beta': 0.3}"
+Earlier test (non-holiday),TSB,Erratic,"{'alpha': 0.05, 'beta': 0.3}"
+Earlier test (non-holiday),TSB,Intermittent,"{'alpha': 0.3, 'beta': 0.05}"
+Earlier test (non-holiday),TSB,Lumpy,"{'alpha': 0.15, 'beta': 0.3}"
+Earlier test (non-holiday),Random forest,all (one pooled model),"{'min_samples_leaf': 50, 'max_features': 0.33}"

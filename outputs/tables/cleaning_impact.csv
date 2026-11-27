@@ -1,0 +1,7 @@
+test_window,version,input_units_sampled_products,change_vs_A_pct,product_weeks_changed_pct,products_with_a_cap
+Main test (pre-Christmas),A: cancellations removed,1129515.0,0.0,0.0,
+Main test (pre-Christmas),B: returns subtracted,1113598.0,-1.409188899660474,6.4126213592233015,
+Main test (pre-Christmas),C: large orders capped,911527.0,-19.299256760645058,11.718446601941748,153.0
+Earlier test (non-holiday),A: cancellations removed,987890.0,0.0,0.0,
+Earlier test (non-holiday),B: returns subtracted,973127.0,-1.4943971494802089,5.359223300970874,
+Earlier test (non-holiday),C: large orders capped,786620.0,-20.37372581967628,9.970873786407768,145.0
